@@ -1,0 +1,37 @@
+[
+	{
+		"location": "What’s your favorite thing about your hometown?",
+		"about": "What drew you to your current line of work?",
+		"experience": "What’s one experience in your career that’s changed you for the better?",
+		"hobbies": "What hobby brings you the most joy, and how did you discover it?",
+		"education": "What’s a lesson from school that’s stuck with you all these years?"
+	},
+	{
+		"location": "If you could show someone around your area, where would you take them first?",
+		"about": "What’s a moment in your job that made you feel especially proud?",
+		"experience": "Can you recall a time when you overcame a big challenge at work?",
+		"hobbies": "Is there a hobby you’re passionate about that others might find surprising?",
+		"education": "Did you have a teacher who made a big impact on your life?"
+	},
+	{
+		"location": "Have you discovered any cozy spots that make you feel at home?",
+		"about": "If you could give one piece of advice to someone entering your field, what would it be?",
+		"experience": "What’s a piece of wisdom you’ve gained from your journey so far?",
+		"hobbies": "How do your hobbies help you connect with others?",
+		"education": "How has your education influenced the way you see the world?"
+	},
+	{
+		"location": "Does your neighborhood have any quirky traditions or events?",
+		"about": "What part of your job makes you excited to start the day?",
+		"experience": "Who’s been your biggest supporter or mentor along the way?",
+		"hobbies": "What’s a creative project you’ve worked on recently?",
+		"education": "What’s something you learned outside of school that’s been invaluable?"
+	},
+	{
+		"location": "How does the landscape where you live inspire you?",
+		"about": "How do you balance work and your personal passions?",
+		"experience": "What’s the most heartwarming moment you’ve had in your professional life?",
+		"hobbies": "How do your hobbies reflect your personality?",
+		"education": "If you could thank one person from your educational journey, who would it be and why?"
+	}
+]
